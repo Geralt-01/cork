@@ -9,7 +9,7 @@ It is inspired by the excellent work of [CrossOver](https://www.codeweavers.com/
 
 > Cork is early software. Expect rough edges, and please file issues.
 
-## Why Cork is nice
+## Why Cork is better
 
 - **Simple, honest CLI + native SwiftUI app** — install, run, bundle apps and games with clear commands and a clean GUI.
 - **Managed runtime** — one command downloads and verifies a pinned Wine build, with SHA-256 checks and safe archive extraction. No Homebrew, no manual setup.
